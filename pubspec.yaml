@@ -1,0 +1,33 @@
+name: cafe_pos
+description: Cafe POS App
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  provider: ^6.1.1
+  google_fonts: ^6.1.0
+  image_picker: ^1.0.7
+  print_bluetooth_thermal: ^1.1.9
+  shared_preferences: ^2.2.2
+  share_plus: ^12.0.1
+  permission_handler: ^11.3.0
+  intl: ^0.19.0
+  qr_flutter: ^4.1.0
+  printing: ^5.14.2
+  open_file: ^3.5.11
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  msix: ^3.16.12
+
+flutter:
+  uses-material-design: true
